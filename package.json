@@ -1,0 +1,27 @@
+{
+  "name": "openclaw-morning-brief",
+  "version": "1.0.0",
+  "description": "Smart morning brief generator for OpenClaw - aggregates weather, priorities, and agent status",
+  "main": "morning-brief.js",
+  "scripts": {
+    "start": "node morning-brief.js",
+    "brief": "node morning-brief.js",
+    "test": "node -e \"const {MorningBrief} = require('./morning-brief.js'); console.log('Module loads correctly')\""
+  },
+  "keywords": [
+    "openclaw",
+    "automation",
+    "morning-brief",
+    "agent",
+    "productivity"
+  ],
+  "author": "Belt Team / Tim (⚙️)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/urbansupplyposh-blip/openclaw-morning-brief.git"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
